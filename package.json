@@ -1,0 +1,1 @@
+{"description":"Administración de condominios — automatización de recepción y aplicación de pagos, saldos en tiempo real para vecinos (etapa de diseño)","name":"admin-condominios","private":true,"stack":{"nota":"Stack planeado, aún no instalado. Proyecto en etapa de investigación y documentación de diseño.","planeado":["Node.js","Express","SQL","React"]},"version":"0.1.0"}
